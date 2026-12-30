@@ -21,6 +21,7 @@ import tempfile
 from pathlib import Path
 
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+REQUIRED_LEAN_VERSION = "4.37.1"
 PROHIBITED_RE = re.compile(r"\b(import|sorry|admit|axiom|native_decide|unsafe|implemented_by)\b")
 
 
@@ -69,7 +70,11 @@ def main():
     ver = subprocess.run([lean_bin, "--version"], capture_output=True, text=True)
     require(ver.returncode == 0, f"FAIL: lean --version exited {ver.returncode}: {ver.stderr}")
     ver_line = ver.stdout.strip().splitlines()[0]
-    print(f"LEAN_VERSION: {ver_line}")
+    require(
+        f"version {REQUIRED_LEAN_VERSION}" in ver_line,
+        f"FAIL: pinned Lean version {REQUIRED_LEAN_VERSION} required, got: {ver_line}",
+    )
+    print(f"LEAN_VERSION: {ver_line} (pinned {REQUIRED_LEAN_VERSION} verified)")
 
     src_path = Path(args.lean_file)
     require(src_path.is_file(), f"FAIL: Lean file not found: {src_path}")

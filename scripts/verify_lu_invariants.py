@@ -231,24 +231,13 @@ def four_copy_lu_invariant(n, D, squares):
                                                 * <Psi_2(r_i, c_{i xor 1}) | Psi_2(r_{i xor 3}, c_{i xor 3})>.
     For real integer-scaled witnesses (entries scaled by D), the integer sum is divided by D^16.
 
-    Fast exact evaluation via factorization over (r_0, r_2, c_0, c_1, c_2, c_3) vs (r_1, r_3):
-    For fixed (c_0, c_1, c_2, c_3):
-      i=0 uses (r_0, r_2, r_3): G1[(r_0,c_1),(r_2,c_2)] * G2[(r_0,c_1),(r_3,c_3)]
-      i=2 uses (r_2, r_0, r_1): G1[(r_2,c_3),(r_0,c_0)] * G2[(r_2,c_3),(r_1,c_1)]
-      i=1 uses (r_1, r_3, r_2): G1[(r_1,c_0),(r_3,c_3)] * G2[(r_1,c_0),(r_2,c_2)]
-      i=3 uses (r_3, r_1, r_0): G1[(r_3,c_2),(r_1,c_1)] * G2[(r_3,c_2),(r_0,c_0)]
-    Wait: group by (r_0, r_2) and (r_1, r_3) cleanly!
-    For fixed (c_0, c_1, c_2, c_3), notice:
-      - Factor A(r_0, r_2, r_3) = G1[(r_0,c_1),(r_2,c_2)] * G2[(r_0,c_1),(r_3,c_3)] * G2[(r_3,c_2),(r_0,c_0)]
-      - Factor B(r_1, r_2, r_3) = G1[(r_1,c_0),(r_3,c_3)] * G2[(r_1,c_0),(r_2,c_2)] * G2[(r_2,c_3),(r_1,c_1)]
-      - Coupling C(r_0, r_2) = G1[(r_2,c_3),(r_0,c_0)]
-      - Coupling D(r_1, r_3) = G1[(r_3,c_2),(r_1,c_1)]
-    Even simpler: sum over r_0 FIRST (depends only on r_2, r_3) and sum over r_1 FIRST (depends only on r_2, r_3)!
-      S0(r_2, r_3) = sum_{r_0} G1[(r_0,c_1),(r_2,c_2)] * G1[(r_2,c_3),(r_0,c_0)] * G2[(r_0,c_1),(r_3,c_3)] * G2[(r_3,c_2),(r_0,c_0)]
-      S1(r_2, r_3) = sum_{r_1} G1[(r_1,c_0),(r_3,c_3)] * G1[(r_3,c_2),(r_1,c_1)] * G2[(r_1,c_0),(r_2,c_2)] * G2[(r_2,c_3),(r_1,c_1)]
-      I_4 = sum_{c_0, c_1, c_2, c_3} sum_{r_2, r_3} S0(r_2, r_3) * S1(r_2, r_3) !
-    That reduces O(n^8) to O(n^7) with massive sparsity (G1, G2 have O(n) nonzeros per row),
-    running in milliseconds for n <= 15!
+    Fast exact evaluation by summing over r_0 and r_1 first for each fixed (c_0, c_1, c_2, c_3):
+      S0(r_2, r_3) = sum_{r_0} G1[(r_0,c_1),(r_2,c_2)] * G1[(r_2,c_3),(r_0,c_0)]
+                              * G2[(r_0,c_1),(r_3,c_3)] * G2[(r_3,c_2),(r_0,c_0)]
+      S1(r_2, r_3) = sum_{r_1} G1[(r_1,c_0),(r_3,c_3)] * G1[(r_3,c_2),(r_1,c_1)]
+                              * G2[(r_1,c_0),(r_2,c_2)] * G2[(r_2,c_3),(r_1,c_1)]
+      I_4 = sum_{c_0, c_1, c_2, c_3} sum_{r_2, r_3} S0(r_2, r_3) * S1(r_2, r_3)
+    This exploits Gram sparsity (O(n) nonzeros per row) and evaluates exactly in milliseconds for n <= 15.
     """
     require(len(squares) == 2, "4-copy invariant implemented for t=2 (4-party states)")
     S1, S2 = squares

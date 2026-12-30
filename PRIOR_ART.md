@@ -9,9 +9,9 @@
 
 | Venue | Coverage & Key Findings |
 |---|---|
-| **arXiv** | Screened 31 QLS/MOQLS records; inspected full TeX sources for `2507.20154v1` (Han et al.), `2607.12933v2` (Ball-Simoens), `2611.01465v1` (Bhunia), `2111.04055` (Zang-Facchi-Tian), `2608.29201` (Zhang-Cao), `2003.13639` (Burchardt-Raissi), `1607.04429` (Cavenagh et al.). No competing `3-MOQLS(12)` record located. |
+| **arXiv** | Screened 31 QLS/MOQLS records; inspected full TeX sources for `2507.20154v1` (Han et al.), `2607.12933v2` (Ball-Simoens), `2611.01465v1` (Bhunia), `2111.04055` (Zang-Facchi-Tian), `2608.29201v2` (Zhang-Cao), and `2003.13639` (Burchardt-Raissi); `1607.04429v2` (Cavenagh, Donovan, and Demirkale) was checked via arXiv metadata/abstract. No competing `3-MOQLS(12)` record located. |
 | **OpenRSI (`physics-commons`)** | Live issue `https://github.com/OpenRSI-Foundation/physics-commons/issues/2528` (17 Dec 2026) establishes a switched nonclassical `3-MOQLS(8)` (yielding a weak idempotent `2-MOQLS(8)` as an immediate corollary). |
-| **GitHub** | Screened `droidosergioh/quantum-latin-*` (all 5 repositories, including `quantum-latin-nonclassical` and `quantum-latin-two-companions` containing McKay's order-12 array `data/oa12.txt`), `0thernes/quantum-latin-design-frontier`, `xiaohuang-6/pc-840-moqls10-obstructions`, and Google DeepMind's `formal-papers-2026` (`TwistedProduct.lean`, public by 5 Dec 2026). |
+| **GitHub** | Screened `droidosergioh/quantum-latin-*` (all 5 repositories, including `quantum-latin-nonclassical` and `quantum-latin-two-companions` containing McKay's order-12 array `data/oa12.txt` via SageMath), `0thernes/quantum-latin-design-frontier`, `xiaohuang-6/pc-840-moqls10-obstructions`, and Google DeepMind's `formal-papers-2026` (`TwistedProduct.lean`, public by 5 Dec 2026). |
 | **AIRR & Hexagon** | Confirmed Hernandez Lopez `ARR-2026-066VFN610M98M8EP` (29 Dec 2026, link-only preprint, not peer reviewed) and `hexagon:2612.03962v1` / Zenodo `10.5281/zenodo.25372802` (18 Dec 2026, asymptotic maximal cardinality). |
 | **Zenodo, HAL, OpenAlex, Crossref, Semantic Scholar** | Screened 9 QLS Zenodo records, 1 HAL record, 67 OpenAlex records, 40 Crossref records, and citing works of Han et al. and Ball-Simoens. Confirmed Ball-Simoens *Phys. Rev. Lett.* **137**(5), 050202 (`doi:10.1103/hxzf-nmpx`) and Zang, Zhang, Tian, and Fei (2026), *Advanced Quantum Technologies* (`doi:10.1002/qute.70293`, assessed via Crossref metadata/abstract; Wiley full text not accessed). |
 | **Blocked / Unsearched** | Google Scholar (HTTP 429), ResearchGate direct scraping (HTTP 403), and GigaLean internal index were not exhaustively searched; "no prior record located as of 2026-12-30" reflects only the venues that answered. |
@@ -40,8 +40,8 @@
    - Simultaneous cross-block criterion `(B2)` and restricted `k`-symbol reduction **Proposition B6**: Proved here (with exact scope boundary verified at `D = 45`).
 
 5. **Theorems C, D, E, and Lemmas F, G:**
-   - **Theorem C:** Generalizes the subgroup case of translation nets / partial congruence partitions (Jungnickel 1992, `doi:10.1016/0012-365X(92)90550-Y`) and complements Bhunia's finite-ring ceiling (`arXiv:2611.01465v1`, Prop 10.4) to arbitrary subsets when `v_p(n) = 1`.
-   - **Theorem D:** Exact double-counting proof at order 7 (related to Latin-trade obstructions in Cavenagh, Donovan, and Demirkale 2016, `arXiv:1607.04429`), paired with exact `0/84` `Z[zeta_7]` Fourier idempotency check.
+   - **Theorem C:** Generalizes the subgroup case of translation nets / partial congruence partitions (Hachenberger and Jungnickel 1992, `doi:10.1016/0012-365X(92)90550-Y`) and complements Bhunia's finite-ring ceiling (`arXiv:2611.01465v1`, Prop 10.4) to arbitrary subsets when `v_p(n) = 1`.
+   - **Theorem D:** Exact double-counting proof at order 7 (related to orthogonal trades in Cavenagh, Donovan, and Demirkale 2016, `arXiv:1607.04429v2`), paired with exact `0/84` `Z[zeta_7]` Fourier idempotency check.
    - **Theorem E:** Local linearization + exact mod-29 rank-589 isolation certificate for the Ball-Simoens `fourier7_Q_zeta7.json` witness.
    - **Lemma F:** Adapts monomial local-unitary rigidity for minimal-support `k`-uniform states (Burchardt and Raissi 2020, *Phys. Rev. A* 102, 022413, `arXiv:2003.13639`) to nonclassical outputs of `t >= 3` MOQLS.
    - **Lemma G:** Elementary hole-transversal restriction matching the classical `v >= 4k` condition for `3-IMOLS(v; k)`.

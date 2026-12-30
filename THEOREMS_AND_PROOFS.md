@@ -119,7 +119,7 @@ Let $L_1, \dots, L_t$ be classical $t$-$\mathrm{MOLS}(n)$ ($d = t + 1$ fixed com
 ## Theorem C (Ceiling for Abelian Group-Covariant Frequency Families)
 
 **Attribution and Scope.**
-The subgroup case of Theorem C belongs to the theory of translation nets and partial congruence partitions (Jungnickel 1992, `doi:10.1016/0012-365X(92)90550-Y`); Bhunia (`arXiv:2611.01465v1`, Proposition 10.4) proves the finite-ring analogue $\min_i (p_i^{a_i} - 1)$ for Ball-Simoens Theorem 6 without requiring $v_p(n) = 1$. Theorem C extends the $v_p(n) = 1$ ceiling to arbitrary (non-subgroup) frequency subsets in any finite abelian group $K$ of order $n^2$, even when every square is nonclassical.
+The subgroup case of Theorem C belongs to the theory of translation nets and partial congruence partitions (Hachenberger and Jungnickel 1992, `doi:10.1016/0012-365X(92)90550-Y`); Bhunia (`arXiv:2611.01465v1`, Proposition 10.4) proves the finite-ring analogue $\min_i (p_i^{a_i} - 1)$ for Ball-Simoens Theorem 6 without requiring $v_p(n) = 1$. Theorem C extends the $v_p(n) = 1$ ceiling to arbitrary (non-subgroup) frequency subsets in any finite abelian group $K$ of order $n^2$, even when every square is nonclassical.
 
 **Statement.**
 Let $K$ be a finite abelian group of order $n^2$, and let $U_1, \dots, U_d \subseteq K$ be subsets of size $n$ such that every nontrivial character $\chi \in \widehat{K} \setminus \{1\}$ vanishes on all but at most one $U_i$ (where $\chi(U) = \sum_{u \in U} \chi(u)$). If a prime $p$ divides $n$ to the exact first power ($v_p(n) = 1$, i.e., $p \mid n$ and $p^2 \nmid n$), then
