@@ -1,0 +1,78 @@
+{
+  "title": "All-Nonclassical 3-MOQLS(12), Unified Strong Idempotent 2-MOQLS(v) for v >= 9, Multi-Square Switching, and Partial Zero-Mathlib Lean 4 Certification",
+  "upload_type": "software",
+  "description": "Exact rational (D = 5) and cyclotomic (Q(zeta_7)) witnesses, proofs, exact local-unitary separation certificates, and a partial zero-Mathlib (Init-only) Lean 4 formalization for Mutually Orthogonal Quantum Latin Squares (MOQLS). Includes four pairwise LU and party-permutation inequivalent all-nonclassical 3-MOQLS(12) witnesses, a unified theorem and explicit witnesses for strong all-nonclassical 2-idempotent MOQLS(v) for every v >= 9, an exact mod-29 rank-589 isolation certificate and 0/84 Fourier idempotency exclusion at order 7, an exhaustive order-12 group orthomorphism enumerator, an optimization-safe exact algebraic verifier with 15 hostile negative controls, and a 69-declaration Lean 4.37.1 axiom audit.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum Latin squares",
+    "mutually orthogonal quantum Latin squares",
+    "MOQLS",
+    "quantum combinatorics",
+    "2-uniform states",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2507.20154",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2607.12933",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/hxzf-nmpx",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2611.01465",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2111.04055",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1002/qute.70293",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2003.13639",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/0012-365X(92)90550-Y",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1607.04429",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2608.29201",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2528",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

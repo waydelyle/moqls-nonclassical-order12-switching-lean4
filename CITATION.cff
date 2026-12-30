@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, witnesses, or Lean 4 formalization, please cite it using these metadata."
+type: software
+title: "All-Nonclassical 3-MOQLS(12), Unified Strong Idempotent 2-MOQLS(v) for v >= 9, Multi-Square Switching, and Partial Zero-Mathlib Lean 4 Certification"
+authors:
+  - family-names: Lyle
+    given-names: Wayde
+    orcid: "https://orcid.org/0009-0002-3379-4540"
+    affiliation: "Independent (Isle of Man)"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/waydelyle/moqls-nonclassical-order12-switching-lean4"
+keywords:
+  - quantum Latin squares
+  - mutually orthogonal quantum Latin squares
+  - MOQLS
+  - 2-uniform states
+  - quantum combinatorics
+  - Lean 4
+abstract: "Four pairwise local-unitary and party-permutation inequivalent exact rational all-nonclassical 3-MOQLS(12) witnesses, a unified proof and exact rational witnesses establishing strong all-nonclassical 2-idempotent MOQLS(v) for every integer v >= 9, structural theorems on simultaneous switching, abelian frequency ceilings, order-7 obstructions, and local rigidity (with exact mod-29 rank-589 isolation certificate), plus a partial zero-Mathlib Lean 4 formalization audited across all 69 declarations."
